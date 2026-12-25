@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>OD Romanian Studios</title>
+<meta name="claude:search" content="Bilingual Romanian and English website for a game studio with two mobile games and three Roblox games. Visitors watch trailers, look at screenshots, open the Roblox pages and find the contact address. Dark, cinematic look in electric blue, with the studio logo as an eclipse over a mountain village. Also: game studio portfolio, indie developer landing page.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="OD Romanian Studios: jocuri făcute în România pentru telefon și Roblox. Deep Pockets, From Village to City, Candy Pets, Transport Tycoon, Gym Evolution.">
+<meta name="theme-color" content="#02060d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Exo+2:ital,wght@1,700;1,800&display=swap">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#jocuri" data-en="Skip to games">Sari la jocuri</a>
+
+<header class="hero" id="sus">
+  <div id="hero-art" aria-hidden="true"></div>
+  <nav>
+    <a class="brand" href="#sus">OD Romanian Studios</a>
+    <div class="links">
+      <a href="#jocuri" data-en="Games">Jocuri</a>
+      <a href="#studio">Studio</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="lang" role="group" aria-label="Limbă / Language">
+      <button id="lang-ro" type="button" lang="ro" aria-label="Română" aria-pressed="true">RO</button>
+      <button id="lang-en" type="button" lang="en" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+  </nav>
+  <div class="intro">
+    <h1>OD Romanian Studios</h1>
+    <p data-en="Games made in Romania, for your phone and for Roblox.">Jocuri făcute în România, pentru telefon și pentru Roblox.</p>
+    <a class="btn" href="#jocuri" data-en="See the games">Vezi jocurile</a>
+  </div>
+</header>
+
+<main>
+  <section id="jocuri">
+    <div class="head">
+      <h2 data-en="Games">Jocuri</h2>
+    </div>
+    <div id="list"></div>
+  </section>
+
+  <section id="studio">
+    <div class="stitch" aria-hidden="true"></div>
+    <div class="wrap">
+      <h2 data-en="Made in Romania">Făcut în România</h2>
+      <div>
+        <p data-en="OD Romanian Studios is a game studio based in Romania.">OD Romanian Studios este un studio de jocuri din România.</p>
+        <p data-en="Three of our games can be played on Roblox. Deep Pockets and From Village to City are on their way to Google Play.">Trei dintre jocurile noastre se joacă pe Roblox. Deep Pockets și From Village to City sunt pe drum spre Google Play.</p>
+      </div>
+    </div>
+    <div class="stitch" aria-hidden="true"></div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2 data-en="Write to us">Scrie-ne</h2>
+    <p data-en="About our games, a collaboration or a bug you found.">Despre jocuri, o colaborare sau un bug pe care l-ai găsit.</p>
+    <p class="mail"><a id="mail" href="#contact"></a> <button id="copy" class="btn" type="button"></button></p>
+    <p id="social"></p>
+    <p class="end"><span>© <span id="year"></span> OD Romanian Studios</span> <a href="#sus" data-en="Back to top">Înapoi sus</a></p>
+  </div>
+</footer>
+<script src="content.js"></script>
+<script src="scenes.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
